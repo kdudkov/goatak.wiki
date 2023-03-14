@@ -3,7 +3,7 @@ server {
     listen 80 default_server;
     listen [::]:80 default_server;
 
-    server_name test.takserver.ru;
+    server_name takserver.example.com;
 
     root /var/www/html;
 
@@ -23,7 +23,7 @@ server {
 
     root /var/www/html;
 
-    server_name test.takserver.ru; # managed by Certbot
+    server_name takserver.example.com;
 
     location / {
         try_files $uri =404;
@@ -32,7 +32,7 @@ server {
 
 server {
     listen 8443 ssl http2;
-    server_name test.takserver.ru;
+    server_name takserver.example.com;
 
     include snippets/certbot.conf;
 
@@ -44,24 +44,25 @@ server {
 
 server {
     listen 8444 ssl http2;
-    server_name test.takserver.ru;
+    server_name takserver.example.com;
 
     include snippets/certbot.conf;
 
-   auth_basic "Restricted";
-   auth_basic_user_file  /etc/nginx/htpasswd;
+    auth_basic "Restricted";
+    auth_basic_user_file  /etc/nginx/htpasswd;
 
-   location / {
-       access_log /var/log/nginx/atak-adm.log;
-       proxy_pass http://127.0.0.1:8080;
-   }
+    location / {
+        access_log /var/log/nginx/atak-adm.log;
+        proxy_pass http://127.0.0.1:8080;
+    }
 }
 
 server {
     listen 8446 ssl http2;
-    server_name test.takserver.ru;
+    server_name takserver.example.com;
 
     include snippets/certbot.conf;
+
     location / {
         access_log /var/log/nginx/atak-cert.log;
         proxy_pass http://127.0.0.1:8447;
