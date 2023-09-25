@@ -1,7 +1,7 @@
 # How to install GoATAK server
 
 ## TCP only fast start server
-- download [latest server_* release](https://github.com/kdudkov/goatak/releases/) for your architecture
+- download `server_*.zip` for your architecture from [releases](https://github.com/kdudkov/goatak/releases/) page
 - unzip it to destination folder
 - run `goatac_server`
 - that's all!
