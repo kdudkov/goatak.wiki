@@ -19,5 +19,5 @@ configure server in ATAK-CIV client:
 
 ## Client config examples
 
-[examples](clientConfigExamples)
+[examples](Client-Config-Examples)
 
