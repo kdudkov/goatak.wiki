@@ -23,4 +23,4 @@ fields:
 - `callsign` (optional): force client to use callsign
 - `team` (optional): force client to use team. Possible values: `White`, `Yellow`, `Orange`, `Magenta`, `Red`, `Maroon`, `Purple`, `Dark Blue`, `Blue`, `Cyan`, `Teal`, `Green`, `Dark Green`, `Brown`
 - `role` (optional): force client to use role.  possible values: `HQ`, `Team Lead`, `Team Member`, `K9`, `Forward Observer`, `Sniper`, `Medic`, `RTO`
-- `read_scope`: list of groups user can see messages from
+- `read_scope` (optional): list of groups user can see messages from
