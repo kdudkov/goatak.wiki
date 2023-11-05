@@ -20,7 +20,7 @@ for secure installation you need:
 - server cert for user certificate check and enrollment
 - domain name and trusted https certificate (f.e. from letsencrypt) for it to enroll and check user certificates and admin access
 
-### configuretion steps
+### server configuretion steps
 To make certificates, you will need openssl library. On OSX you can install it using `brew install openssl`
 
 - first, download `server_*.zip` for your architecture from [releases](https://github.com/kdudkov/goatak/releases/) page to some folder and unzip it
@@ -51,9 +51,12 @@ ssl:
   use_ssl: true
 ```
 
-and add `hginx`, `traefik` or other proxy to simplify intergation with letsencrypt.
+### https proxy configuration
+
+add `hginx`, `traefik` or other proxy to simplify intergation with letsencrypt.
 
 exampe nginx config (`/etc/nginx/sites-availabled/default`)
+all certbot data is in `snippets/certbot.conf` file
 
 ```
 server {
@@ -99,6 +102,8 @@ server {
 	}
 }
 ```
+
+### firewall
 
 open ports on firewall:
 - `8443` web api
