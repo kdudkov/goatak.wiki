@@ -1,0 +1,1 @@
+Users information is stored in `users.yml` file
