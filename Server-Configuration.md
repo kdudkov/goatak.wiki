@@ -12,7 +12,7 @@ server config is stored in `goatak_server.yml` file.
 - `users_file`: Default is `users.yml`
 - `webtak_root`: If WebTAK is usign, path to root webtak folder
 
-# `ssl` section
+# ssl section
 - `ssl.use_ssl`: if set to `true`, server will use certificate to handle https connections on `api_addr`
 - `ssl.ca`: name of ca file (usually `cert/cacert.pem`)
 - `ssl.cert`: name of certificate file (usually `cert/server.pem`)
