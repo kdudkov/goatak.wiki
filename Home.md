@@ -16,6 +16,7 @@ configure server in ATAK-CIV client:
 ## Install your own server
 
 [Fast start](Server-Fast-Start)
+
 [Server config options](Server-Configuration)
 
 ## Client config examples
