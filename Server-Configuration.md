@@ -7,7 +7,7 @@ server config is stored in `goatak_server.yml` file.
 - `tcp_addr`: sets the port (and optional interface address) for insecure tcp cot listening. Default is `:8999`
 - `udp_addr`: sets the port (and optional interface address) for insecure tcp cot listening. Default is `:8999`
 - `ssl_addr`: sets the port (and optional interface address) for secure tcp client connections
-- `log`: Default is `false`
+- `log`: if true - logs all incoming cot's to {data_dir}/log folder. Default is `false`
 - `data_dir`: root dir to store all data. Default is `data`
 - `users_file`: Default is `users.yml`
 - `webtak_root`: If WebTAK is usign, path to root webtak folder
