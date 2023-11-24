@@ -10,7 +10,7 @@ server config is stored in `goatak_server.yml` file.
 - `log`: if true - logs all incoming cot's to {data_dir}/log folder. Default is `false`
 - `data_dir`: root dir to store all data. Default is `data`
 - `users_file`: Default is `users.yml`
-- `webtak_root`: If WebTAK is usign, path to root webtak folder
+- `webtak_root`: If WebTAK is using, path to root webtak folder
 
 # ssl section
 - `ssl.use_ssl`: if set to `true`, server will use certificate to handle https connections on `api_addr`
