@@ -19,6 +19,8 @@ configure server in ATAK-CIV client:
 
 [Server config options](Server-Configuration)
 
+[Folders structure](Folders-Structure)
+
 ## Client config examples
 
 [examples](Client-Config-Examples)
