@@ -1,8 +1,8 @@
 # GoATAK wiki
 
-## Test server
+## Public server
 
-We install free public server at `takserver.ru`
+We offer free public server at [takserver.ru](https://takserver.ru)
 
 to use server install ATAK-CIV client from [Google Play](https://play.google.com/store/apps/details?id=com.atakmap.app.civ&hl=en_US) or [apkpure](https://m.apkpure.com/ru/atak-civ-civil-use/com.atakmap.app.civ) to your android device
 
