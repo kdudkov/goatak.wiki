@@ -15,6 +15,8 @@ configure server in ATAK-CIV client:
 
 ## Install your own server
 
+[Docker compose fast start](Compose-Fast-Start)
+
 [Fast start](Server-Fast-Start)
 
 [Server config options](Server-Configuration)
